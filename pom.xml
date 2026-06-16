@@ -216,12 +216,16 @@
     </dependencyManagement>
 
     <modules>
-        <module>ruoyi-admin</module>
-        <module>ruoyi-framework</module>
-        <module>ruoyi-system</module>
-        <module>ruoyi-quartz</module>
-        <module>ruoyi-generator</module>
-        <module>ruoyi-common</module>
+<!--        <module>ruoyi-admin</module>-->
+<!--        <module>ruoyi-framework</module>-->
+<!--        <module>ruoyi-system</module>-->
+<!--        <module>ruoyi-quartz</module>-->
+<!--        <module>ruoyi-generator</module>-->
+<!--        <module>ruoyi-common</module>-->
+        <module>xops-log-tool</module>
+        <module>xops-framework</module>
+        <module>xops-system</module>
+        <module>xops-common</module>
     </modules>
     <packaging>pom</packaging>
 
